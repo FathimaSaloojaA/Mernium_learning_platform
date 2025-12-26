@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #0B0B0F; /* dark background for all pages */
+  color: #EDEDED; /* default text color */
+  font-family: 'Poppins', sans-serif; /* nice clean font */
+}
+
+/* Make all elements use border-box */
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+/* Remove extra spacing for main sections */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Ensure footer sticks to bottom if content is short */
+main {
+  flex: 1;
+}
+
+/* Optional: smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
